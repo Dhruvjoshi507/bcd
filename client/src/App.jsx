@@ -570,7 +570,7 @@ export default function App() {
                   </div>
 
                   {/* Model Ranking */}
-                  <div className="bg-slate-900/40 border border-slate-800 rounded-3xl p-6 md:p-8">
+                  {/* <div className="bg-slate-900/40 border border-slate-800 rounded-3xl p-6 md:p-8">
                     <h3 className="text-xl font-bold text-white mb-6">
                       Overall Model Ranking
                     </h3>
@@ -615,7 +615,7 @@ export default function App() {
                           </motion.div>
                         ))}
                     </div>
-                  </div>
+                  </div> */}
                 </motion.div>
               )}
             </motion.div>
