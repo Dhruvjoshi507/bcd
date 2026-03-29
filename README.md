@@ -84,7 +84,7 @@ The frontend is a modern Single Page Application (SPA) built with **React** and 
 2. Create a virtual environment and activate it: `python -m venv venv`
 3. Install dependencies: `pip install -r requirements.txt`
 4. Ensure the pre-trained weights (`yolov8n.pt`, `yolov8s.pt`, `yolov8m.pt`) are placed in `server/models/`.
-5. Start the API server: `uvicorn main:app --reload`
+5. Start the API server: `uvicorn main_val:app --reload`
 
 ### Frontend Setup
 1. Navigate to the `client/` directory.
